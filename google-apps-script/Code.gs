@@ -35,7 +35,7 @@ var SMS_TOKEN_PROPERTY = "SMS_WEBHOOK_TOKEN";
 // The app adds it automatically (global.js). Google accounts must be on this list; email/password
 // accounts are created by you in the Firebase console, so any of them is allowed.
 var FIREBASE_WEB_API_KEY = "AIzaSyBwJEOW3jVBHLizWiJjT4a_Tay-2yUCZwk";
-var GOOGLE_ALLOWED_EMAILS = ["ken05462@gmail.com", "nancyngari2@gmail.com"];
+var GOOGLE_ALLOWED_EMAILS = ["ken05462@gmail.com", "nancyngari2@gmail.com", "edcasaagency08@gmail.com"];
 var PUBLIC_ACTIONS = { incoming_sms: true };
 // A checked token is remembered this long so each page load does not wait on Google.
 var AUTH_CACHE_SECONDS = 300;
@@ -2282,7 +2282,7 @@ function freeAppHelp(q) {
     [/(add|new|register|create).*(tenant)|tenant.*(add|new)/, "**Add a tenant**\n1. Open **Tenants** and use **Add New Tenant**.\n2. Enter name, phone (07… or +254…), ID, house number and rent, plus next of kin.\n3. Tap **Save Tenant**. RentPro warns you if the house is already occupied."],
     [/remind|send (an )?sms|whatsapp/, "**Send a rent reminder**\n1. Open the tenant's profile and tap **Reminder**.\n2. Pick English or Kiswahili and tap **Draft**.\n3. Tap **SMS** or **WhatsApp** to send it from your phone.\nOr ask me for _reminders for everyone owing_."],
     [/former|old tenants/, "**Former tenants**\nOpen **Former tenants** (Tenants → Former tenants) to see everyone who moved out, their final balance, reason and deposit status."],
-    [/sign ?in|log ?in|password|access|account|google/, "**Signing in**\nUse **Sign in with Google** with an allowed account (ken05462@gmail.com or nancyngari2@gmail.com). Other accounts are refused for safety."],
+    [/sign ?in|log ?in|password|access|account|google/, "**Signing in**\nUse **Sign in with Google** with an allowed account (ken05462@gmail.com, nancyngari2@gmail.com, or edcasaagency08@gmail.com). Other accounts are refused for safety."],
     [/install|apk|app on (my )?phone|android|download the app/, "**Install the Android app**\nCopy **RentPro.apk** to the phone, open it and allow installing from this source. Sign in with an allowed Google account; it uses the same data as the website."],
     [/tenant pay|payment lookup|pay page|how (do )?tenants pay|paybill/, "**How tenants pay**\nM-Pesa → Lipa na M-Pesa → Pay Bill → business **247247**, account **275515#<house>**. The **Payment Lookup** page shows a tenant their account number. Ask me for a _payment instructions message_."],
     [/\bai\b|assistant|you do/, "**Using the AI**\nTap **Ask AI** on any page for quick actions about that page, or open **AI Assistant** to chat. Ask in plain words, e.g. _who is late?_, _tell me about house 7_, _expenses last month_, _how do I add a tenant?_"]

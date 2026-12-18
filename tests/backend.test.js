@@ -704,9 +704,11 @@ test("invalid or expired tokens are refused", () => {
 test("an allowed Google account and an email/password account are let in", () => {
   const { api } = authBackend({
     "tok-google": google("ken05462@gmail.com"),
+    "tok-edcasa": google("edcasaagency08@gmail.com"),
     "tok-password": { email: "caretaker@example.com", providerUserInfo: [{ providerId: "password" }] }
   });
   assert.equal(api.get({ action: "getTenants", idToken: "tok-google" }).success, true);
+  assert.equal(api.get({ action: "getTenants", idToken: "tok-edcasa" }).success, true);
   assert.equal(api.get({ action: "getTenants", idToken: "tok-password" }).success, true);
 });
 
